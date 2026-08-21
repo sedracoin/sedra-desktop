@@ -10,12 +10,13 @@ Your wallet stays on your machine. Mining and AI-earning both require an open wa
 
 ## Download
 
-Grab the latest installer from the [Releases](https://github.com/sedracoin/sedra-desktop/releases/latest) page:
+Get the latest installer from **[sedracoin.com/download](https://sedracoin.com/download)** (always current),
+or from the [GitHub Releases](https://github.com/sedracoin/sedra-desktop/releases/latest) page:
 
 - Windows: `SEDRA-Desktop-<version>-setup.exe`
 - Linux: `.AppImage` or `.deb`
 
-Verify your download against `SHA256SUMS.txt`.
+Both sources serve the same build; use whichever you prefer.
 
 ## Why a separate repo
 
